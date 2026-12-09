@@ -1,0 +1,15 @@
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorderapp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorderapp2.AssemblyInfoInputs.cache
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorderapp2.AssemblyInfo.cs
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorderapp2.csproj.CoreCompileInputs.cache
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\bin\Debug\net10.0-windows\foodorderapp2.exe
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\bin\Debug\net10.0-windows\foodorderapp2.deps.json
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\bin\Debug\net10.0-windows\foodorderapp2.runtimeconfig.json
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\bin\Debug\net10.0-windows\foodorderapp2.dll
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\bin\Debug\net10.0-windows\foodorderapp2.pdb
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorderapp2.dll
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\refint\foodorderapp2.dll
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorderapp2.pdb
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorderapp2.genruntimeconfig.cache
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\ref\foodorderapp2.dll
+C:\Users\adyao\source\repos\foodorderapp2\foodorderapp2\obj\Debug\net10.0-windows\foodorde.46543A80.Up2Date
